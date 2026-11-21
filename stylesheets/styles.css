@@ -16,6 +16,18 @@
 
 html { background: var(--surface); }
 
+/* Keep every page aligned with long pages that need a vertical scrollbar. */
+@media screen {
+  html { overflow-y: scroll; }
+
+  @supports (scrollbar-gutter: stable) {
+    html {
+      overflow-y: auto;
+      scrollbar-gutter: stable;
+    }
+  }
+}
+
 body {
   margin: 0;
   padding: 50px;
